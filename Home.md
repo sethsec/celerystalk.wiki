@@ -1,5 +1,7 @@
 Welcome to the celerystalk wiki!
 
 * [[Installation]]
+* [[Configuration]]
 * [[Usage]]
-* [[Design/Workflow]]
+* [[Architecture]]
+
