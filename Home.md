@@ -4,4 +4,5 @@ Welcome to the celerystalk wiki!
 * [[Configuration]]
 * [[Usage]]
 * [[Architecture]]
+* [[Troubleshooting]]
 
