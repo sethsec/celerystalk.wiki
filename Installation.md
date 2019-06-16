@@ -14,7 +14,7 @@ Kali:
 
 ### Need to start over/Reset?
 
-The reset script in the setup directory will:
+The following command will :
 * Remove all .pyc files
 * Wipe the celerystalk database
 * Remove any jobs still in the Redis queue
@@ -22,8 +22,5 @@ The reset script in the setup directory will:
 
 
 ```
-# cd setup
-# ./reset.sh
-# cd ..
-# ./celerystalk ...
+# ./celerystalk admin reset
 ```
